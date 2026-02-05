@@ -81,9 +81,9 @@ The Power BI dashboard highlights:
 - Policy readiness and intervention prioritization  
 
 ### Dashboard Screenshots
-![AQI Overview](dashboards/AQI_Overview.png)
-![Demand & EV Transition](dashboards/Demand_EV_Transition.png)
-![Market Prioritization](dashboards/Market_Prioritization.png)
+![AQI Overview](dashboards/AQI Overview 1.png)
+![Demand & EV Transition](dashboards/Demand and EV Transition 2.png)
+![Market Prioritization](dashboards/Market Prioritization.png)
 
 ---
 
@@ -102,4 +102,5 @@ India-Air-Quality-Vehicle-Demand-Analytics/
 │   ├── Demand_EV_Transition.png
 │   └── Market_Prioritization.png
 └── README.md
+
 
