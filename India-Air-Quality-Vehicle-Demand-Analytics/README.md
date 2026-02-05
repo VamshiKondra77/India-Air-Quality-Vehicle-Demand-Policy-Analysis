@@ -1,148 +1,105 @@
-India Air Quality, Vehicle Demand & EV Transition Analytics
-📌 Project Overview
+🚦 Data Analytics | Air Quality | EV Transition | Policy Insights
 
-This project presents an end-to-end data analytics study of air quality (AQI) in India and its relationship with vehicle demand, fuel mix (fossil vs electric), population exposure, and public health outcomes.
+# 🇮🇳 India Air Quality, Vehicle Demand & Policy Analysis
 
-Using Python for data processing and Power BI for visualization, the project identifies high-risk states, policy intervention priorities, and market opportunities for electric vehicles and clean mobility.
+## 📌 Project Overview
+This project presents an **end-to-end data analytics study** of **air quality (AQI)** in India and its relationship with **vehicle demand, fuel mix (fossil vs electric), population exposure, and public health outcomes**.
 
-🎯 Objectives
+Using **Python** for data analysis and **Power BI** for visualization, the project identifies **high-risk states**, **policy intervention priorities**, and **market opportunities** for electric vehicles (EVs) and clean mobility solutions.
 
-Analyze long-term air quality trends (AQI) across Indian states
+---
 
-Study the impact of vehicle growth and fossil fuel dependence on air pollution
+## 🎯 Objectives
+- Analyze long-term **Air Quality Index (AQI)** trends across Indian states  
+- Study the impact of **vehicle growth and fossil fuel dependence** on air pollution  
+- Evaluate **EV adoption readiness** across states  
+- Link **air pollution with public health outcomes**  
+- Identify **policy priority states** using a composite risk framework  
 
-Evaluate EV adoption readiness at a state level
+---
 
-Link air pollution with public health outcomes
-
-Identify policy priority states using a composite risk index
-
-📊 Data Sources
-
-Air Quality Index (AQI): Day-wise, state-wise data for major Indian cities
-
-Vehicle Registration Data: State-wise vehicle class and fuel type
-
-Public Health Data: Disease outbreaks related to respiratory illnesses
-
-Population Projections: State-year population estimates
+## 📊 Data Sources
+- **Air Quality Index (AQI)**: Day-wise, state-wise AQI data for major Indian cities  
+- **Vehicle Registration Data**: State-wise vehicle class and fuel-type registrations  
+- **Public Health Data**: Disease outbreak data related to respiratory illnesses  
+- **Population Projections**: State-level population estimates  
 
 (All datasets are sourced from publicly available Government of India portals.)
 
-🛠 Tools & Technologies
+---
 
-Python: Pandas, NumPy, Matplotlib
+## 🛠 Tools & Technologies
+- **Python**: Pandas, NumPy, Matplotlib  
+- **Data Analysis**: Feature engineering, correlation analysis  
+- **Visualization**: Power BI  
+- **Version Control**: GitHub  
 
-Visualization: Power BI
+---
 
-Data Analysis: Correlation analysis, feature engineering
+## 🧠 Methodology
+### 1. Data Cleaning & Preparation
+- Converted date columns to datetime format  
+- Handled missing values using median and logical imputation  
+- Standardized categorical variables  
 
-Version Control: GitHub
+### 2. Feature Engineering
+- Average AQI per state and year  
+- Vehicle demand and fuel share (fossil vs electric)  
+- Pollution exposure index  
+- Clean transition readiness score  
 
-🧠 Methodology
-1. Data Cleaning & Preparation
+### 3. Data Integration
+- Merged AQI, vehicle, population, and health datasets at **state–year level**  
+- Created a **master analytical dataset** for modeling and visualization  
 
-Converted date columns to datetime format
+### 4. Risk & Policy Analysis
+- Developed a **Policy Opportunity Index** combining:
+  - Air quality severity  
+  - Vehicle demand pressure  
+  - Pollution exposure  
+  - EV adoption gap  
+- Classified states into:
+  - **High Risk – Immediate Intervention**
+  - **Medium Risk – Transition Zone**
+  - **Low Risk – Sustaining & Scaling**
 
-Handled missing values using median and logical imputation
+---
 
-Removed irrelevant columns and standardized categories
+## 📈 Key Insights
+- Fossil fuel vehicles dominate the market across all states  
+- States with high vehicle demand but low EV share represent the largest market opportunity  
+- Strong correlation observed between **AQI, vehicle demand, and pollution exposure**  
+- EV adoption shows potential to improve AQI over a **3–5 year horizon**  
 
-2. Feature Engineering
+---
 
-Average AQI per state and year
+## 📊 Dashboard Overview
+The Power BI dashboard highlights:
 
-Vehicle demand per capita
+- AQI trends by state (2015–2025)  
+- Vehicle demand vs EV adoption across risk categories  
+- Policy readiness and intervention prioritization  
 
-Fossil vs electric fuel share
+### Dashboard Screenshots
+![AQI Overview](dashboards/AQI_Overview.png)
+![Demand & EV Transition](dashboards/Demand_EV_Transition.png)
+![Market Prioritization](dashboards/Market_Prioritization.png)
 
-Pollution exposure index
+---
 
-Clean transition readiness score
-
-3. Data Integration
-
-Merged AQI, vehicle, population, and health datasets at state–year level
-
-Created a master analytical table for modeling and visualization
-
-4. Risk & Policy Analysis
-
-Built a Policy Opportunity Index combining:
-
-Air quality severity
-
-Vehicle density
-
-Pollution exposure
-
-EV adoption gap
-
-Classified states into:
-
-High Risk – Immediate Intervention
-
-Medium Risk – Transition Zone
-
-Low Risk – Sustaining & Scaling
-
-📈 Key Insights
-
-High-risk states consistently show AQI > 200 with very low EV penetration
-
-Fossil fuel vehicles dominate the market across all states
-
-States with high vehicle demand but low EV share represent the largest market opportunity
-
-Strong correlation observed between AQI, vehicle demand, and pollution exposure
-
-EV adoption shows potential to improve AQI over a 3–5 year horizon
-
-📊 Dashboard Preview
-
-Screenshots of the Power BI dashboard are available below:
-
-
-
-
-
-
-📁 Project Structure
+## 📁 Project Structure
+```text
 India-Air-Quality-Vehicle-Demand-Analytics/
 ├── notebooks/
-│   ├── 01_aqi_data_cleaning.ipynb
+│   └── 01_aqi_data_cleaning.ipynb
 ├── data/
 │   └── processed/
 │       ├── master_state_year.csv
 │       ├── aqi_health.csv
 │       └── aqi_vehicle.csv
 ├── dashboards/
-│   └── air_quality_dashboard.pbix
+│   ├── AQI_Overview.png
+│   ├── Demand_EV_Transition.png
+│   └── Market_Prioritization.png
 └── README.md
-📌 Outcomes & Use Cases
-
-Policy planning for air quality and EV incentives
-
-Market analysis for EV manufacturers and infrastructure providers
-
-Public health risk assessment using environmental indicators
-
-Portfolio project demonstrating data analytics, storytelling, and domain insight
-
-🚀 Future Enhancements
-
-City-level AQI modeling
-
-Time-series forecasting of air quality
-
-Machine learning models for AQI prediction
-
-Deeper causal analysis between EV adoption and AQI improvement
-
-👤 Author
-
-Vamshi Kondra
-Data Analytics | Python | Power BI | Policy & Market Insights
-
-📎 This project is part of my data analytics portfolio.
 
